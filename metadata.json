@@ -1,0 +1,5 @@
+{
+  "name": "Crimson Sandbox",
+  "description": "A high-octane top-down 2D shooter sandbox. Fight off waves of enemies with physics-based movement, dynamic blood particle effects, and responsive gunplay.",
+  "requestFramePermissions": []
+}
